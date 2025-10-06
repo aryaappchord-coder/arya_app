@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "477145110455",
+    "firebase_url": "https://arya-app-chord-default-rtdb.firebaseio.com",
+    "project_id": "arya-app-chord",
+    "storage_bucket": "arya-app-chord.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477145110455:android:2be19fbd98d8871e1fba32",
+        "android_client_info": {
+          "package_name": "com.example.arya_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8a_WPMP7-P5FYJILa2aiRdprjV7Ug6vc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
